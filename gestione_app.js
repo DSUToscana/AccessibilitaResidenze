@@ -734,7 +734,7 @@ async function salvaTuttoOLD() {
 
 
 
-async function salvaTutto() {
+async function salvaTutto(btn_salva) {
   // --------------------------------------------------
   // 1. SALVATAGGIO SCHEDA RESIDENZE
   // --------------------------------------------------
@@ -755,6 +755,9 @@ async function salvaTutto() {
   if (!idResidenzaVal) {
     return mostraMessaggio("Seleziona prima una residenza.", true);
   }
+
+  btn_salva.disabled = true;
+  btn_salva.visibile = false;
 
   const idResidenzaId = parseInt(idResidenzaVal);
 
